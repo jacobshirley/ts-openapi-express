@@ -58,7 +58,7 @@
         "@types/node": "^24.0.0",
         "@types/supertest": "^7.0.0",
         "@types/swagger-ui-express": "^4.1.6",
-        "openapi-types": "^12.1.0",
+        "openapi-types": "^13.0.0",
         "openapi-typescript": "^7.4.1",
         "supertest": "^7.0.0",
         "typescript": "^6.0.2",
